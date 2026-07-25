@@ -1,0 +1,80 @@
+h1 {
+  color: rgb(35, 10, 105);
+  border-top: 10px inset purple;
+  border-bottom: 10px inset purple;
+  font-size: 50px;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+  text-align: center;
+}
+.but1{
+  background-color: brown;
+  color: bisque;
+  width: 150px;
+  height: 50px;
+  font-weight: bold;
+  border: solid;
+  box-shadow: 10px 10px 20px gray;
+  font-size: larger;
+
+}
+.but1:hover{
+  cursor: pointer;
+   box-shadow: 10px 10px 20px gray;
+   background-color: brown;
+   color: rgb(236, 236, 236);
+   border-color: brown;
+   border-radius: 20px;
+}
+
+.but2{
+  width: 150px;
+  height: 50px;
+  background-image: linear-gradient(rgb(129, 16, 101) , rgb(224, 150, 202) , rgb(155, 80, 155));
+  font-weight: bold;
+  font-size: larger;
+  border-radius: 20px; 
+
+}
+.but2:hover{
+   background-image: linear-gradient(rgb(129, 16, 101) , rgb(224, 150, 202) , rgb(155, 80, 155));
+  background-color: transparent;
+  color: transparent;
+  background-clip: text;
+  border: 3px ridge purple;
+}
+
+.but3{
+  width: 150px;
+  height: 50px;
+  border: 3px solid black;
+  font-weight: bold;
+  font-size: larger;
+  box-shadow: 20px 10px black;
+  background-color: rgb(1, 59, 90);
+  color: azure;
+
+}
+.but3:hover{
+  cursor: pointer;
+  background-color: rgb(1, 59, 90);
+  color: azure;
+   box-shadow: 20px 10px 20px gray;
+   border-radius: 10px;
+}
+
+.but4{
+  width: 120px;
+  height: 50px;
+  border-radius: 12px;
+  background-color: white;
+  color: rgb(90, 89, 89) ;
+  font-size: 20px;
+  box-shadow: 10px 15px 30px rgb(170, 170, 170);
+  border: none;
+}
+
+.but4:hover{
+  cursor: pointer;
+  background-color: black;
+}
